@@ -10,7 +10,7 @@ Practicar los fundamentos de HTML5: estructura semántica, navegación entre pá
 > Nota: el sitio no tiene estilos (CSS) todavía — el foco es exclusivamente HTML.
 
 ## Demo
-🔗 [Ver sitio en vivo](https://GuidoSaez.github.io/recipe-website/)
+🔗 [Ver sitio en vivo](https://guidosaez.github.io/odin-recipes/)
 
 ## Tecnologías
 - HTML5
