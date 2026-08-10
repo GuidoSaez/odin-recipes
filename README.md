@@ -1,4 +1,4 @@
-# Recipe Website
+# Recipe Website :pizza:
 
 ## Descripción
 Sitio web básico de recetas de cocina, desarrollado como práctica de HTML5 vanilla.
