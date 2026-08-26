@@ -5,13 +5,15 @@
   font-family: 'Courier New', Courier, monospace, sans-serif;
 }
 
+/* INDEX */
+
 body {
   background-color: #ddd;
 }
 
 h1 {
   font-size: 60px;
-  margin-top: 90px;
+  margin: 20px 0;
   text-align: center;
 }
 
@@ -23,4 +25,62 @@ h1 {
 .recipe-list__item {
   margin: 10px 0;
   font-size: 18px;
+}
+
+/* PAGES */
+
+.button-home {
+  display: inline-block;
+  font-size: 20px;
+  padding: 7px 20px;
+  margin: 10px;
+  border: 2px solid #000;
+  border-radius: 10px;
+  color: #000;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  margin: 30px auto;
+}
+
+.subtitle {
+  font-size: 35px;
+  text-align: center;
+  margin: 40px 0 30px 0;
+}
+
+.description {
+  padding: 3px 60px;
+}
+
+h3 {
+  font-size: 25px;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.ingredient-list {
+  text-align: center;
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.ingredient-list__item {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+h4 {
+  margin: 10px 0;
+  padding: 0 60px;
+}
+
+.preparation-list {
+  padding: 0 100px;
+}
+
+.preparation-list__item {
+  margin: 3px 0;
 }
